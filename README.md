@@ -1,15 +1,15 @@
-# CateringKu - Sistem Pemesanan Paket Catering 
+# CateringKu - Sistem Pemesanan Paket Catering
 
 Aplikasi web menggunakan **Laravel**, **Laravel Breeze**, **Blade**, **Tailwind CSS**, dan **MySQL** untuk mengelola kategori paket catering, kuota produksi harian, batas minimal pesanan (MOQ), aturan pemesanan minimal H-2, serta verifikasi pesanan berbasis role (`admin` dan `user`).
 
 ## Skema Relasi Tabel
 
-| Tabel | Kolom Penting |
-|---|---|
-| User | `id`, `name`, `email`, `password`, `role`, `phone` |
-| Categories | `id`, `name`, `description`, `price`, `min_order`, `daily_quota` |
-| Packages | `id`, `category_id`, `name`, `description`, `price`, `min_order`, `daily_quota`, `image` |
-| Orders | `id`, `order_code`, `user_id`, `package_id`, `event_name`, `event_date`, `event_address`, `portions`, `price_per_portion`, `total_price`, `penalty_fee`, `payment_proof`, `status`, `notes`, `admin_note` |
+| Tabel      | Kolom Penting                                                                                                                                                                                             |
+| ---------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| User       | `id`, `name`, `email`, `password`, `role`, `phone`                                                                                                                                                        |
+| Categories | `id`, `name`, `description`, `price`, `min_order`, `daily_quota`                                                                                                                                          |
+| Packages   | `id`, `category_id`, `name`, `description`, `price`, `min_order`, `daily_quota`, `image`                                                                                                                  |
+| Orders     | `id`, `order_code`, `user_id`, `package_id`, `event_name`, `event_date`, `event_address`, `portions`, `price_per_portion`, `total_price`, `penalty_fee`, `payment_proof`, `status`, `notes`, `admin_note` |
 
 Relasi Eloquent:
 
