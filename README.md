@@ -22,6 +22,7 @@ User hasMany Order, Order belongsTo User
 ## Langkah Instalasi
 
 Jalankan perintah berikut di terminal, pastikan sudah berlokasi di folder project:
+
     ```bash
     git clone <URL_REPOSITORY_GITHUB_NAMA FOLDER>
     cd catering-app
