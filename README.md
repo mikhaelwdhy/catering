@@ -22,7 +22,8 @@ User hasMany Order, Order belongsTo User
 ## Langkah Instalasi
 
 Jalankan perintah berikut di terminal, pastikan sudah berlokasi di folder project:
-    ```bash
+
+```bash
     git clone <URL_REPOSITORY_GITHUB_NAMA FOLDER>
     cd catering-app
 
@@ -35,7 +36,7 @@ Jalankan perintah berikut di terminal, pastikan sudah berlokasi di folder projec
     php artisan migrate --seed
     php artisan storage:link
     php artisan serve
-    ```
+```
 
 ## Akun Demo
 
